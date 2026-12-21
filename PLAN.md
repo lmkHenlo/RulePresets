@@ -114,3 +114,9 @@ These decisions were confirmed before the first public release:
   for the active preset dialog and its original background, text, transition, and tint state
   is restored on every close path. This keeps vanilla dialogs such as Exit-to-main-menu
   visually unchanged.
+
+## Addendum — 1.0.1 packaging
+
+- The published `v1.0.0` history is kept and `v1.0.1` is a new commit and tag.
+- The Thunderstore archive stages only the Markdown records from `docs/`. The three
+  verification screenshots stay in the source repository and are excluded from the package.

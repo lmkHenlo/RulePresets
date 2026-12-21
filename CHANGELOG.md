@@ -7,6 +7,17 @@ use `Major.Minor.Patch` (matching Thunderstore).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-20
+
+### Changed
+
+- Slimmed the Thunderstore archive by removing the three documentation screenshots from the
+  package. The screenshots stay in the source repository for verification, while the
+  Markdown verification and audit records still ship. The archive drops from about 2.6 MB
+  to about 55 KB.
+- The release now lives in a new commit and `v1.0.1` tag after the published `v1.0.0`
+  release.
+
 ## [1.0.0] - 2026-12-20
 
 ### Added

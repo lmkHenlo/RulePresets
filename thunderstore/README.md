@@ -4,7 +4,7 @@
 
 Save and load eight numbered rule presets right from the Super Battle Golf Rules page.
 
-Version 1.0.0 for Super Battle Golf 1.5.1-868 with BepInEx 5 on Windows x64.
+Version 1.0.1 for Super Battle Golf 1.5.1-868 with BepInEx 5 on Windows x64.
 
 RulePresets adds eight numbered preset slots to the Rules page. Set up the rules and item
 probabilities you want, save them to a slot, and load them again whenever your group wants
@@ -66,7 +66,7 @@ Super Battle Golf/
         └── SbgRulePresets.dll
 ```
 
-4. Start the game. `BepInEx\LogOutput.log` reports when RulePresets 1.0.0 has loaded.
+4. Start the game. `BepInEx\LogOutput.log` reports when RulePresets 1.0.1 has loaded.
 
 ## Usage
 

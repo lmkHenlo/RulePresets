@@ -137,7 +137,13 @@ foreach ($file in @('manifest.json', 'icon.png', 'CHANGELOG.md', 'LICENSE')) {
     Copy-Item -LiteralPath (Join-Path $root $file) -Destination (Join-Path $stage $file)
 }
 Copy-Item -LiteralPath $packageReadmePath -Destination (Join-Path $stage 'README.md')
-Copy-Item -LiteralPath (Join-Path $root 'docs') -Destination (Join-Path $stage 'docs') -Recurse
+$stageDocs = Join-Path $stage 'docs'
+New-Item -ItemType Directory -Force -Path $stageDocs | Out-Null
+Get-ChildItem -LiteralPath (Join-Path $root 'docs') -File -Filter '*.md' |
+    ForEach-Object { Copy-Item -LiteralPath $_.FullName -Destination (Join-Path $stageDocs $_.Name) }
+if (Get-ChildItem -LiteralPath $stageDocs -Recurse -File | Where-Object { $_.Extension -ne '.md' }) {
+    throw 'The Thunderstore package docs folder must contain Markdown records only; screenshots stay in the repository.'
+}
 
 $archive = Join-Path $distRoot "$packageFolderName.zip"
 if (Test-Path -LiteralPath $archive) {

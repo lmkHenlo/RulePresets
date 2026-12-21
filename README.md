@@ -97,7 +97,7 @@ $game = "C:\Program Files (x86)\Steam\steamapps\common\Super Battle Golf"
 Copy-Item .\plugins\SbgRulePresets.dll "$game\BepInEx\plugins\"
 ```
 
-Start the game and look for `Rule Presets 1.0.0` and "Rule Presets: numbered controls
+Start the game and look for `Rule Presets 1.0.1` and "Rule Presets: numbered controls
 attached to the Rules page" in `BepInEx\LogOutput.log`. Updating only replaces the plugin
 DLL; saved presets stay in your BepInEx config folder. To build it yourself, see
 [Building from source](#building-from-source).
@@ -208,8 +208,8 @@ pwsh ./tools/build.ps1 -GameDir "C:\Program Files (x86)\Steam\steamapps\common\S
 ```
 
 This runs the unit checks, compiles against the game assemblies, and writes the staged
-Thunderstore folder `dist\lmkHenlo-RulePresets-1.0.0\` and
-`dist\lmkHenlo-RulePresets-1.0.0.zip`. Pass `-GameDir` if the game is not in the default
+Thunderstore folder `dist\lmkHenlo-RulePresets-1.0.1\` and
+`dist\lmkHenlo-RulePresets-1.0.1.zip`. Pass `-GameDir` if the game is not in the default
 Steam folder. The script stops if `manifest.json`, `SbgRulePresets.csproj`,
 `RulePresetsPlugin.PluginVersion`, and `CHANGELOG.md` don't agree on the version.
 

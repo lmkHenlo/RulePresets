@@ -13,7 +13,7 @@ namespace SbgRulePresets
     {
         public const string PluginGuid = "lmkHenlo.SbgRulePresets";
         public const string PluginName = "Rule Presets";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.0.1";
 
         private Harmony _harmony;
         private RulePresetsController _controller;

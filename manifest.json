@@ -1,7 +1,7 @@
 {
   "name": "RulePresets",
   "author": "lmkHenlo",
-  "version_number": "1.0.0",
+  "version_number": "1.0.1",
   "website_url": "https://github.com/lmkHenlo/RulePresets",
   "description": "Save and load eight numbered rule presets right from the Super Battle Golf Rules page.",
   "dependencies": [

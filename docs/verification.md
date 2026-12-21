@@ -1,6 +1,6 @@
 # Verification record
 
-Verified for **RulePresets 1.0.0** by **lmkHenlo** on **2026-12-20** against the installed
+Verified for **RulePresets 1.0.1** by **lmkHenlo** on **2026-12-20** against the installed
 Steam build of **Super Battle Golf 1.5.1-868** with **BepInEx 5.4.23.6 x64** and Unity
 6000.3.27f2 on Windows 11.
 
@@ -15,8 +15,9 @@ Steam build of **Super Battle Golf 1.5.1-868** with **BepInEx 5.4.23.6 x64** and
   clean UTF-8/atomic writes, and failed-save cleanup with the previous main file intact.
 - **0 compiler warnings and 0 errors** against the installed game assemblies.
 - A staged Thunderstore folder and
-  `dist/lmkHenlo-RulePresets-1.0.0.zip` containing the plugin DLL, manifest, icon, README,
-  changelog, license, and the docs linked from the packaged README.
+  `dist/lmkHenlo-RulePresets-1.0.1.zip` containing the plugin DLL, manifest, icon, README,
+  changelog, license, and the Markdown verification/audit records. The three documentation
+  screenshots remain in the source repository but are excluded from the package.
 - The staged manifest declares `BepInEx-BepInExPack-5.4.2305`, the current community pack
   (which ships BepInEx 5.4.23.5); the local build and live runs use BepInEx 5.4.23.6.
 
@@ -65,7 +66,7 @@ pre-mod baseline. This fixed a side effect where copying Cancel's styling had le
 vanilla Exit label looking grey after using the preset dialogs.
 
 The final staged plugin DLL has SHA-256
-`9C92384FE96CECDBDA7786FB217CFADA2D1915EC9FB4F4EE542ECF7031255A3A`.
+`47EA61E7B9E34841958C4DAF1B749F18AD12BEC4C04885DA627D152AECBA5F2E`.
 **lmkHenlo** is the author and maintainer.
 
 ## Vanilla isolation audit
