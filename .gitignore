@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+artifacts/
+dist/
+
+# IDE and local tool state
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+.serena/
+
+# Local game/mod runtime data
+*.log
+RulePresets.json
+RulePresets.json.*
+
+# Local test scratch
+.tmp/
