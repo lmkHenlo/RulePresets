@@ -7,6 +7,10 @@ use `Major.Minor.Patch` (matching Thunderstore).
 
 ## [Unreleased]
 
+### Changed
+
+- **License:** relicensed from MIT to MIT No Attribution (`MIT-0`).
+
 ## [1.0.1] - 2026-12-20
 
 ### Changed

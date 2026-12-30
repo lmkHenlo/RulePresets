@@ -1,6 +1,6 @@
 # RulePresets
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/lmkHenlo/RulePresets/blob/main/LICENSE)
+[![license](https://img.shields.io/badge/license-MIT--0-blue.svg?style=flat-square)](https://github.com/lmkHenlo/RulePresets/blob/main/LICENSE)
 
 Save and load eight numbered rule presets right from the Super Battle Golf Rules page.
 
@@ -129,4 +129,4 @@ saved presets stay in the config folder until you delete them there.
 
 ## License
 
-[MIT](https://github.com/lmkHenlo/RulePresets/blob/main/LICENSE) © 2026 lmkHenlo
+[MIT-0](https://github.com/lmkHenlo/RulePresets/blob/main/LICENSE) © 2026 lmkHenlo

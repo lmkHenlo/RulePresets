@@ -1,6 +1,6 @@
 # RulePresets
 
-[![license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+[![license](https://img.shields.io/badge/license-MIT--0-blue.svg?style=flat-square)](LICENSE)
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
 Save and load eight numbered rule presets right from the Super Battle Golf Rules page.
@@ -259,4 +259,4 @@ If you edit this README, please follow the
 
 ## License
 
-[MIT](LICENSE) © 2026 lmkHenlo
+[MIT-0](LICENSE) © 2026 lmkHenlo

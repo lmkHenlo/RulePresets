@@ -61,14 +61,14 @@ if ($csproj -notmatch "<InformationalVersion>$escapedVersion</InformationalVersi
 if ($pluginSource -notmatch ('PluginVersion\s*=\s*"' + $escapedVersion + '"')) { throw 'RulePresetsPlugin.PluginVersion does not match manifest.json.' }
 if ($changelog -notmatch ('(?m)^## \[' + $escapedVersion + '\] - \d{4}-\d{2}-\d{2}\s*$')) { throw 'CHANGELOG.md has no dated heading for the manifest version.' }
 if ($readmeLines -notcontains [string]$manifest.description) { throw 'README short description must be a standalone line identical to manifest.json description.' }
-if ($readme -notmatch '\[!\[license\]\(https://img\.shields\.io/badge/license-MIT-blue\.svg\?style=flat-square\)\]\(LICENSE\)') {
-    throw 'README must have the linked MIT license badge used by the LightGreen documentation.'
+if ($readme -notmatch '\[!\[license\]\(https://img\.shields\.io/badge/license-MIT--0-blue\.svg\?style=flat-square\)\]\(LICENSE\)') {
+    throw 'README must have the linked MIT-0 license badge used by the LightGreen documentation.'
 }
 if ($readme -notmatch '\[!\[standard-readme compliant\]\(https://img\.shields\.io/badge/readme%20style-standard-brightgreen\.svg\?style=flat-square\)\]\(https://github\.com/RichardLitt/standard-readme\)') {
     throw 'README must have the linked standard-readme compliant badge.'
 }
-if (-not $packageReadme.Contains('[![license](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](' + $repositoryBlob + 'LICENSE)')) {
-    throw 'thunderstore/README.md must link its MIT license badge to the GitHub LICENSE page.'
+if (-not $packageReadme.Contains('[![license](https://img.shields.io/badge/license-MIT--0-blue.svg?style=flat-square)](' + $repositoryBlob + 'LICENSE)')) {
+    throw 'thunderstore/README.md must link its MIT-0 license badge to the GitHub LICENSE page.'
 }
 if ($packageReadme.Contains('[![standard-readme compliant]')) {
     throw 'thunderstore/README.md must not contain the standard-readme compliant badge; that badge is only for the repository README.'
